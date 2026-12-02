@@ -1,0 +1,83 @@
+# Progreso del mod Liga MX de Leyendas
+
+Última actualización: 2 de diciembre de 2026
+
+## 👉 Siguiente paso (solo uno)
+
+**Pregunta en el chat de la oficina: "¿Quién tiene FM26 y quién FM27?"**
+
+Son 2 minutos. Con esa respuesta se cierra la Fase 0 y se decide qué versión comprar.
+
+---
+
+## Resumen rápido
+
+| Bloque | Fases | Estado |
+| --- | --- | --- |
+| Preparación (sin el juego) | Datos, plan, repo | ✅ Casi completo |
+| A. Torneo jugable | 0 a 5 | ⏳ Sin empezar (falta comprar el juego) |
+| B. Identidad y estilo | 6 a 8 | ⏳ Sin empezar |
+| C. Entrega | 9 | ⏳ Sin empezar |
+
+## Ya hecho ✅
+
+- [x] Plan v1 escrito ([docs/Plan v1](docs/Plan%20v1%20-%20Mod%20Liga%20MX%20de%20Leyendas.md))
+- [x] 18 clubes elegidos (incluye históricos: Atlante, Tecos, Tiburones Rojos, Monarcas)
+- [x] Plantillas: 347 leyendas con posición, época, nacionalidad y nivel 12–20 (327 confianza alta, 20 media)
+- [x] 27 árbitros con CA/PA y atributos (los atributos son estimados)
+- [x] Roles y rasgos de FM para las 347 leyendas (PR #1)
+- [x] Repositorio en GitHub con datos, plan y carpetas para gráficos
+
+## Decisiones abiertas 🤔
+
+- [ ] **¿FM26 o FM27?** Tendencia: FM26 porque está con descuento. Regla: todos en la oficina deben usar la misma versión, porque el archivo .fmf solo carga en la versión con la que se hizo.
+- [ ] **Comprar el juego** (todavía no está comprado).
+- [ ] Clubes históricos: ¿se crean nuevos o reemplazan clubes actuales? (se decide en la Fase 1)
+
+## Pendientes de datos (se pueden hacer sin el juego)
+
+- [ ] Revisar los 4 jugadores "por confirmar"
+- [ ] Revisar los 20 jugadores de confianza media
+- [ ] Ajustar los 117 roles de confianza baja (son roles genéricos por posición)
+- [ ] Atlas, Santos y Monarcas tienen 17 jugadores (el mínimo). Si da tiempo, sumar 1 o 2 a cada uno
+- [x] Script de Python: nivel → CA/PA, fecha de nacimiento (24–31 años) y atributos 1–20 ([scripts/calcular_atributos.py](scripts/calcular_atributos.py), PR #3)
+- [ ] Revisar la muestra del América y ajustar el script si algo no te cuadra
+
+## Fases del plan
+
+Marca una fase solo cuando su prueba pase.
+
+**Bloque A: torneo jugable**
+
+- [ ] **Fase 0.** Elegir versión y abrir el Pre-Game Editor
+  - Prueba: sabes qué versión tienen todos, guardaste un .fmf vacío y el juego lo carga.
+- [ ] **Fase 1.** Prueba mínima: 1 club con 5 leyendas
+  - Prueba: el club aparece en una partida nueva. Decidir clubes históricos y probar si el juego genera atributos solo con CA/PA.
+- [ ] **Fase 2.** Cerrar pendientes de la hoja y correr el script de Python
+  - Prueba: el script produce un CSV con CA, PA, fecha de nacimiento y posición para los 347.
+- [ ] **Fase 3.** Capturar las 18 plantillas en el editor (un club por sesión)
+  - Prueba: 18 clubes con 17 a 22 jugadores y al menos 2 porteros cada uno.
+  - Clubes capturados: 0 de 18
+- [ ] **Fase 4.** Formato de liga (Apertura/Clausura, liguilla de 8, sin descenso)
+  - Prueba: simulas un Apertura completo y ves 17 jornadas, liguilla y final de ida y vuelta.
+- [ ] **Fase 5.** Árbitros
+  - Prueba: los 27 están en el editor y al menos uno pita en la simulación.
+
+**Bloque B: identidad y estilo**
+
+- [ ] **Fase 6.** Un DT por club con formación y estilo
+- [ ] **Fase 7.** Escudos y uniformes clásicos (2D + colores 3D)
+- [ ] **Fase 8.** Interfaz mexicana y marcador (si no sale, pasa a v1.1 sin culpa)
+
+**Bloque C: entrega**
+
+- [ ] **Fase 9.** Paquete para la oficina + README de una página + jornada de prueba en línea
+
+## Bitácora
+
+Una línea por sesión de trabajo. Sirve para ver que sí avanzas.
+
+| Fecha | Qué hice |
+| --- | --- |
+| 2 dic 2026 | Plan v1, repo en GitHub, roles y rasgos de FM para las 347 leyendas, este archivo de progreso |
+| 2 dic 2026 | Script de atributos: CA/PA, fecha de nacimiento y 47 atributos para las 347 leyendas |
