@@ -25,7 +25,7 @@ Son 2 minutos. Con esa respuesta se cierra la Fase 0 y se decide qué versión c
 - [x] 18 clubes elegidos (incluye históricos: Atlante, Tecos, Tiburones Rojos, Monarcas)
 - [x] Plantillas: 347 leyendas con posición, época, nacionalidad y nivel 12–20 (327 confianza alta, 20 media)
 - [x] 27 árbitros con CA/PA y atributos (los atributos son estimados)
-- [x] Roles y rasgos de FM para las 347 leyendas (PR #1, falta que lo revises y lo aceptes)
+- [x] Roles y rasgos de FM para las 347 leyendas (PR #1)
 - [x] Repositorio en GitHub con datos, plan y carpetas para gráficos
 
 ## Decisiones abiertas 🤔
@@ -40,7 +40,8 @@ Son 2 minutos. Con esa respuesta se cierra la Fase 0 y se decide qué versión c
 - [ ] Revisar los 20 jugadores de confianza media
 - [ ] Ajustar los 117 roles de confianza baja (son roles genéricos por posición)
 - [ ] Atlas, Santos y Monarcas tienen 17 jugadores (el mínimo). Si da tiempo, sumar 1 o 2 a cada uno
-- [ ] Script de Python: nivel → CA/PA, fecha de nacimiento (24–31 años) y posición
+- [x] Script de Python: nivel → CA/PA, fecha de nacimiento (24–31 años) y atributos 1–20 ([scripts/calcular_atributos.py](scripts/calcular_atributos.py), PR #3)
+- [ ] Revisar la muestra del América y ajustar el script si algo no te cuadra
 
 ## Fases del plan
 
@@ -79,3 +80,4 @@ Una línea por sesión de trabajo. Sirve para ver que sí avanzas.
 | Fecha | Qué hice |
 | --- | --- |
 | 2 dic 2026 | Plan v1, repo en GitHub, roles y rasgos de FM para las 347 leyendas, este archivo de progreso |
+| 2 dic 2026 | Script de atributos: CA/PA, fecha de nacimiento y 47 atributos para las 347 leyendas |
