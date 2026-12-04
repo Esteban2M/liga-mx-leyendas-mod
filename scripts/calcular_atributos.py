@@ -1,5 +1,5 @@
 """
-Calcula los datos de Football Manager para las 347 leyendas.
+Calcula los datos de Football Manager para todas las leyendas de la plantilla.
 
 Lee:    data/Liga MX Leyendas - Plantillas.csv
 Escribe: data/Liga MX Leyendas - Atributos FM.csv

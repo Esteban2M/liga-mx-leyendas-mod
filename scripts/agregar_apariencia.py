@@ -61,13 +61,17 @@ LARGO = {"Ca": "calvo", "Co": "corto", "Me": "medio", "La": "largo"}
 # Notas para casos especiales (se agregan a la columna de confianza)
 NOTAS = {
     "Luis Hernández": "Media (rubio teñido, su imagen de los 90)",
+    "Antônio Carlos Santos": "Media (le apodaban 'el Negro Santos')",
+    "Juninho": "Media (Anselmo Vendrechovski, bisabuelos polacos)",
+    "Osmar Donizete": "Media ('Donizete Pantera', afrobrasileño)",
+    "Raymundo 'Pelón' González": "Media (calvo, de ahí el apodo)",
 }
 
 # nombre | etnia | tono 1-20 | color pelo | largo | "?" si hay que revisar
 # Basado en cómo se veían en su época de leyenda (columna "prime").
 APARIENCIA = """
 Guillermo Ochoa|H|6|CO|La|
-Héctor Miguel Zelada|H|5|CO|Co|?
+Héctor Miguel Zelada|H|5|CO|Me|?
 Adrián Chávez|H|8|Ne|Co|
 Mario Trejo|H|9|Ne|Me|?
 Paul Aguilar|H|9|Ne|Co|
@@ -79,7 +83,7 @@ Miguel Layún|H|5|CO|Co|
 Pável Pardo|H|7|Ne|Co|
 Germán Villa|H|8|Ne|Co|
 Cristóbal Ortega|H|9|Ne|Me|
-Antônio Carlos Santos|M|12|Ne|Co|?
+Antônio Carlos Santos|A|16|Ne|Co|
 Carlos Reinoso|H|6|Ne|Me|
 Cuauhtémoc Blanco|H|10|Ne|Co|
 Luis Roberto Alves 'Zague'|M|13|Ne|Co|
@@ -165,13 +169,13 @@ Amaury Epaminondas|H|6|Ne|Co|?
 José Saturnino Cardozo|H|9|Ne|Co|
 José Manuel Abundis|H|8|Ne|Co|
 Héctor Mancilla|H|9|Ne|Co|
-Paulinho|M|14|Ne|Co|?
+Paulinho|H|5|CO|Co|
 Nahuel Guzmán|H|5|CO|La|
 Enrique Palos|H|8|Ne|Co|
 Israel Jiménez|H|8|Ne|Co|
 Osvaldo Batocletti|H|4|CO|Me|?
 Hugo Ayala|H|8|Ne|Co|
-Juninho|M|13|Ne|Co|?
+Juninho|H|4|CO|Co|
 Jorge Torres Nilo|H|8|Ne|Co|
 Guido Pizarro|H|4|CO|Co|
 Rafael Carioca|A|15|Ne|Co|
@@ -239,7 +243,9 @@ Jared Borgetti|H|6|Ne|Co|
 Oribe Peralta|H|9|Ne|Co|
 Matías Vuoso|H|5|CO|Me|?
 Djaniny Tavares|A|17|Ne|Co|
-Miguel Calero|M|12|Ne|Co|?
+Pedro Muñoz|H|8|Ne|Co|?
+Rodrigo 'Pony' Ruiz|H|6|Ne|Me|?
+Miguel Calero|M|14|Ne|Co|?
 Óscar Ustari|H|4|CO|Co|
 Leobardo López|H|8|Ne|Co|
 Aquivaldo Mosquera|A|18|Ne|Co|
@@ -316,6 +322,8 @@ Daniel Osorno|H|7|Ne|Me|
 Julián Quiñones|A|17|Ne|Co|
 Andrés Guardado|H|6|CO|Co|
 Julio Furch|H|5|CO|Co|
+Edwin Cubero|H|8|Ne|Co|?
+Hugo Norberto Castillo|H|6|CO|Co|?
 Pablo Larios|H|7|Ne|Me|
 Jorge Villalpando|H|8|Ne|Co|
 Arturo Álvarez|H|8|Ne|Me|?
@@ -355,6 +363,8 @@ Miguel Sabah|H|8|Ne|Co|
 Luis Gabriel Rey|H|7|Ne|Co|
 Rafael Márquez Lugo|H|7|Ne|Co|
 Raúl Ruidíaz|H|9|Ne|Co|
+Heriberto Morales|H|8|Ne|Co|?
+Mario 'Mudo' Juárez|H|8|Ne|Co|?
 Carlos Briones|H|8|Ne|Co|?
 Alan Cruz|H|8|Ne|Co|?
 Marcelo Gonçalves|H|7|Ne|Co|?
@@ -368,7 +378,7 @@ Porfirio Jiménez|H|8|Ne|Co|?
 Javier Hernández Gutiérrez|H|6|Ne|Me|
 Juan Carlos Leaño|H|4|CO|Co|
 Eustacio Rizo|H|8|Ne|Co|?
-Osmar Donizete|M|14|Ne|Co|?
+Osmar Donizete|A|17|Ne|Co|
 Edson Zwaricz|H|4|CO|Co|?
 Claudio Morena|H|5|CO|Me|?
 Hugo Enrique Kiese|H|7|Ne|Me|?
@@ -391,9 +401,9 @@ Julio Ayllón|H|8|Ne|Co|?
 José Luis 'Loco' Aussín|H|6|Ne|Co|?
 Mariano Ubiracy|M|13|Ne|Co|?
 Ricardo Brandón|H|5|CO|Me|?
-Raymundo 'Pelón' González|H|8|Ne|Ca|?
-Jorge Comas|H|5|CO|Me|?
-Iván Valenciano|M|14|Ne|Co|?
+Raymundo 'Pelón' González|H|8|Ne|Ca|
+Jorge Comas|H|5|CO|La|?
+Iván Valenciano|A|16|Ne|Co|
 Gustavo Biscayzacú|H|5|CO|Co|?
 Tiago Volpi|H|3|CO|Co|
 José Guadalupe Martínez|H|8|Ne|Co|?
@@ -412,6 +422,7 @@ Danilinho|M|13|Ne|Co|
 Emanuel Villa|H|5|CO|Co|
 Camilo Sanvezzo|H|6|Ne|Co|
 Mauro Gerk|H|4|CO|Co|?
+Ángel Sepúlveda|H|9|Ne|Co|
 """
 
 COLUMNAS = ["etnia", "tono_piel", "color_pelo", "largo_pelo", "confianza_apariencia"]
@@ -487,8 +498,8 @@ def actualizar_xlsx(apariencia):
             celda = ws.cell(fila, primera + i, datos[clave])
             if clave == "tono_piel":
                 celda.alignment = Alignment(horizontal="center")
-            if revisar:
-                celda.fill = amarillo
+            # Quita el amarillo si ya se revisó (el script es idempotente)
+            celda.fill = amarillo if revisar else PatternFill(fill_type=None)
 
     # Listas desplegables para que corregir sea elegir, no escribir.
     ultima = ws.max_row
