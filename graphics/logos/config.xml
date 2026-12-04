@@ -1,0 +1,8 @@
+<record>
+	<!-- Generado por scripts/graficos_clubes.py. No lo edites a mano. -->
+	<boolean id="preload" value="false"/>
+	<boolean id="amap" value="false"/>
+	<list id="maps">
+		<!-- Todavía no hay clubes con id_fm -->
+	</list>
+</record>
