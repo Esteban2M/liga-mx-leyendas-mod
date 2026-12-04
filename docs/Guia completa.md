@@ -100,6 +100,8 @@ Usa el **América** (su ficha es `docs/fichas/01 - America.md`).
 
 Anota el resultado en `PROGRESO.md`.
 
+💡 **Vía automática (por probar).** En la comunidad de sortitoutsi se menciona una herramienta para FM27, *Seer Forge*, que importaría clubes, jugadores y uniformes desde Excel directo a un `.fmf`. Todavía no está confirmado qué campos acepta ni si es gratis. Si la encuentras: baja su plantilla de Excel, pruébala solo con el América y, si funciona, armamos un script que pase tus CSV a ese formato. Si no funciona en una sesión, sigue con la captura manual de la Fase 3.
+
 🆘 **Si algo falla**
 - *Los jugadores salen sin club:* te faltó la pestaña **Contract** (club).
 - *Salen con 40 años o más:* la fecha de inicio de FM27 no es la que usa el script. Abre `scripts/calcular_atributos.py`, cambia `FECHA_INICIO` por la fecha en que empieza tu partida, corre los scripts de la Fase 2 y recaptura.
@@ -155,6 +157,8 @@ Ya no tienes que buscar columnas: las fichas de `docs/fichas/` vienen en este or
 ## Fase 3. Capturar las 18 plantillas
 
 ⏱ 1 o 2 sesiones de 30 min por club · 🎯 18 clubes con 18 a 22 jugadores y al menos 2 porteros
+
+Si la vía automática de la Fase 1 funcionó, esta fase se vuelve: correr el script, importar, y revisar cada club con su ficha. Si no, sigue esta rutina.
 
 **La rutina de cada sesión (siempre igual, para no pensar):**
 
