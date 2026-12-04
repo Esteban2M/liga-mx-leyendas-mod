@@ -39,7 +39,8 @@ Son 2 minutos. Con esa respuesta se cierra la Fase 0 y se decide qué versión c
 
 - [ ] Revisar los 4 jugadores "por confirmar"
 - [x] Revisar los 20 jugadores de confianza media
-- [ ] Ajustar los 117 roles de confianza baja (son roles genéricos por posición)
+- [x] Ajustar los roles de confianza baja: 49 de 117 con rol y rasgos según su estilo ([scripts/ajustar_roles.py](scripts/ajustar_roles.py))
+- [ ] Quedan 68 en Baja (casi todos de antes de 1970 o suplentes de Tecos/Puebla/Atlante): revisarlos si encuentras videos o crónicas
 - [ ] Revisar con foto la apariencia de los 126 jugadores en amarillo (confianza Baja), sobre todo los de antes de 1980
 - [ ] Caras reales (facepack en graphics/caras), para después
 - [ ] Atlas, Santos y Monarcas tienen 17 jugadores (el mínimo). Si da tiempo, sumar 1 o 2 a cada uno
@@ -85,3 +86,4 @@ Una línea por sesión de trabajo. Sirve para ver que sí avanzas.
 | 2 dic 2026 | Plan v1, repo en GitHub, roles y rasgos de FM para las 347 leyendas, este archivo de progreso |
 | 2 dic 2026 | Script de atributos: CA/PA, fecha de nacimiento y 47 atributos para las 347 leyendas |
 | 3 dic 2026 | Plantilla v5 (346 leyendas, revisados los 20 de confianza media) y apariencia física (etnia, piel, pelo) |
+| 3 dic 2026 | Roles y rasgos de 49 leyendas que tenían rol genérico; atributos recalculados |
