@@ -24,5 +24,7 @@ desktop.ini
 *.fmf.bak
 output/
 
+# Gráficos con derechos de terceros (el repo es público)
+graphics/caras/*.png
 # Escudos reales: marca registrada, se quedan fuera del repo (ver docs/Uniformes y escudos.md)
 graphics/logos/*.png
