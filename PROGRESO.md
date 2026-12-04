@@ -1,6 +1,6 @@
 # Progreso del mod Liga MX de Leyendas
 
-Última actualización: 3 de diciembre de 2026
+Última actualización: 4 de diciembre de 2026
 
 ## 👉 Siguiente paso (solo uno)
 
@@ -40,7 +40,8 @@ Son 2 minutos. Con esa respuesta se cierra la Fase 0 y se decide qué versión c
 - [ ] Revisar los 4 jugadores "por confirmar"
 - [x] Revisar los 20 jugadores de confianza media
 - [ ] Ajustar los 117 roles de confianza baja (son roles genéricos por posición)
-- [ ] Revisar con foto la apariencia de los 126 jugadores en amarillo (confianza Baja), sobre todo los de antes de 1980
+- [x] Primera pasada de apariencia dudosa: 6 confirmados y 3 ajustados (Antônio Carlos Santos, Juninho, Paulinho, Donizete, Valenciano…)
+- [ ] Revisar con foto los 120 que quedan en amarillo, con la lista de enlaces: [docs/Revision apariencia con foto.md](docs/Revision%20apariencia%20con%20foto.md) (48 son de antes de 1980; 10 por sesión)
 - [ ] Caras reales (facepack en graphics/caras), para después
 - [ ] Atlas, Santos y Monarcas tienen 17 jugadores (el mínimo). Si da tiempo, sumar 1 o 2 a cada uno
 - [x] Script de Python: nivel → CA/PA, fecha de nacimiento (24–31 años) y atributos 1–20 ([scripts/calcular_atributos.py](scripts/calcular_atributos.py), PR #3)
@@ -85,3 +86,4 @@ Una línea por sesión de trabajo. Sirve para ver que sí avanzas.
 | 2 dic 2026 | Plan v1, repo en GitHub, roles y rasgos de FM para las 347 leyendas, este archivo de progreso |
 | 2 dic 2026 | Script de atributos: CA/PA, fecha de nacimiento y 47 atributos para las 347 leyendas |
 | 3 dic 2026 | Plantilla v5 (346 leyendas, revisados los 20 de confianza media) y apariencia física (etnia, piel, pelo) |
+| 4 dic 2026 | Apariencia: corregidos 9 jugadores dudosos y lista de 120 con enlaces a fotos |
