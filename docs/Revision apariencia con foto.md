@@ -1,4 +1,4 @@
-# Revisión de apariencia con foto (120 jugadores)
+# Revisión de apariencia con foto (126 jugadores)
 
 Abre el enlace, mira 2 o 3 fotos de su época (columna *prime*) y compara.
 Si algo no cuadra, corrige su línea en `scripts/agregar_apariencia.py` y quita el `?` al final.
@@ -21,6 +21,7 @@ Tip: haz 10 por sesión. Marca la casilla al terminar cada uno.
 - [ ] [Luis 'Pirata' de la Fuente](https://www.google.com/search?tbm=isch&q=Luis+%27Pirata%27+de+la+Fuente+Tiburones+Rojos+de+Veracruz+futbolista+1943) · Tiburones Rojos de Veracruz 1943-1952 · Mediterráneo/Hispano, piel 6, negro, corto
 - [ ] [Ricardo Álvarez](https://www.google.com/search?tbm=isch&q=Ricardo+%C3%81lvarez+Puebla+futbolista+1945) · Puebla 1945-1950 · Mediterráneo/Hispano, piel 8, negro, corto
 - [ ] [Adalberto 'Dumbo' López](https://www.google.com/search?tbm=isch&q=Adalberto+%27Dumbo%27+L%C3%B3pez+Le%C3%B3n+futbolista+1947) · León 1947-1953 · Mediterráneo/Hispano, piel 8, negro, corto
+- [ ] [Edwin Cubero](https://www.google.com/search?tbm=isch&q=Edwin+Cubero+Atlas+futbolista+1948) · Atlas 1948-1954 · Mediterráneo/Hispano, piel 8, negro, corto
 - [ ] [Julio Ayllón](https://www.google.com/search?tbm=isch&q=Julio+Ayll%C3%B3n+Tiburones+Rojos+de+Veracruz+futbolista+1949) · Tiburones Rojos de Veracruz 1949-1950 · Mediterráneo/Hispano, piel 8, negro, corto
 - [ ] [Marcos Aurelio](https://www.google.com/search?tbm=isch&q=Marcos+Aurelio+Le%C3%B3n+futbolista+1950) · León 1950-1956 · Mediterráneo/Hispano, piel 5, negro, corto
 - [ ] [Antonio Carbajal](https://www.google.com/search?tbm=isch&q=Antonio+Carbajal+Le%C3%B3n+futbolista+1950) · León 1950-1966 · Mediterráneo/Hispano, piel 6, negro, corto
@@ -70,6 +71,7 @@ Tip: haz 10 por sesión. Marca la casilla al terminar cada uno.
 - [ ] [Arturo Álvarez](https://www.google.com/search?tbm=isch&q=Arturo+%C3%81lvarez+Puebla+futbolista+1982) · Puebla 1982-1990 · Mediterráneo/Hispano, piel 8, negro, medio
 - [ ] [Arturo 'Mango' Orozco](https://www.google.com/search?tbm=isch&q=Arturo+%27Mango%27+Orozco+Puebla+futbolista+1982) · Puebla 1982-1990 · Mediterráneo/Hispano, piel 8, negro, medio
 - [ ] [Francisco Javier 'Abuelo' Cruz](https://www.google.com/search?tbm=isch&q=Francisco+Javier+%27Abuelo%27+Cruz+Monterrey+futbolista+1983) · Monterrey 1983-1990 · Mediterráneo/Hispano, piel 8, negro, medio
+- [ ] [Mario 'Mudo' Juárez](https://www.google.com/search?tbm=isch&q=Mario+%27Mudo%27+Ju%C3%A1rez+Monarcas+Morelia+futbolista+1984) · Monarcas Morelia 1984-1999 · Mediterráneo/Hispano, piel 8, negro, corto
 - [ ] [Julio César 'Romerito' Romero](https://www.google.com/search?tbm=isch&q=Julio+C%C3%A9sar+%27Romerito%27+Romero+Puebla+futbolista+1985) · Puebla 1985-1990 · Mediterráneo/Hispano, piel 8, negro, medio
 - [ ] [Roberto Ruiz Esparza](https://www.google.com/search?tbm=isch&q=Roberto+Ruiz+Esparza+Puebla+futbolista+1985) · Puebla 1985-1995 · Mediterráneo/Hispano, piel 5, castaño oscuro, medio
 - [ ] [Sergio Bueno](https://www.google.com/search?tbm=isch&q=Sergio+Bueno+Quer%C3%A9taro+futbolista+1986) · Querétaro 1986-1990 · Mediterráneo/Hispano, piel 6, negro, medio
@@ -88,6 +90,7 @@ Tip: haz 10 por sesión. Marca la casilla al terminar cada uno.
 - [ ] [Milton 'Tita' Queiroz](https://www.google.com/search?tbm=isch&q=Milton+%27Tita%27+Queiroz+Le%C3%B3n+futbolista+1990) · León 1990-1997 · Mestizo (blanco/negro), piel 14, negro, corto
 - [ ] [Félix Fernández](https://www.google.com/search?tbm=isch&q=F%C3%A9lix+Fern%C3%A1ndez+Atlante+futbolista+1990) · Atlante 1990-1997 · Mediterráneo/Hispano, piel 5, castaño oscuro, medio
 - [ ] [Luis Miguel Salvador](https://www.google.com/search?tbm=isch&q=Luis+Miguel+Salvador+Atlante+futbolista+1990) · Atlante 1990-1997 · Mediterráneo/Hispano, piel 7, negro, medio
+- [ ] [Pedro Muñoz](https://www.google.com/search?tbm=isch&q=Pedro+Mu%C3%B1oz+Santos+Laguna+futbolista+1990) · Santos Laguna 1990-2000 · Mediterráneo/Hispano, piel 8, negro, corto
 - [ ] [Daniel Guzmán](https://www.google.com/search?tbm=isch&q=Daniel+Guzm%C3%A1n+Atlante+futbolista+1991) · Atlante 1991-1993 · Mediterráneo/Hispano, piel 8, negro, medio
 - [ ] [Pedro Massacessi](https://www.google.com/search?tbm=isch&q=Pedro+Massacessi+Atlante+futbolista+1991) · Atlante 1991-1994 · Mediterráneo/Hispano, piel 4, castaño oscuro, medio
 - [ ] [Sergio Verdirame](https://www.google.com/search?tbm=isch&q=Sergio+Verdirame+Monterrey+futbolista+1992) · Monterrey 1992-1996 · Mediterráneo/Hispano, piel 5, castaño oscuro, medio
@@ -107,8 +110,10 @@ Tip: haz 10 por sesión. Marca la casilla al terminar cada uno.
 - [ ] [Sergio 'Ratón' Zárate](https://www.google.com/search?tbm=isch&q=Sergio+%27Rat%C3%B3n%27+Z%C3%A1rate+Necaxa+futbolista+1995) · Necaxa 1995-1999 · Mediterráneo/Hispano, piel 4, castaño oscuro, medio
 - [ ] [Carlos María Morales](https://www.google.com/search?tbm=isch&q=Carlos+Mar%C3%ADa+Morales+Toluca+futbolista+1995) · Toluca 1995-2002 · Mediterráneo/Hispano, piel 5, castaño oscuro, corto
 - [ ] [Joaquín Velázquez](https://www.google.com/search?tbm=isch&q=Joaqu%C3%ADn+Vel%C3%A1zquez+Puebla+futbolista+1995) · Puebla 1995-2005 · Mediterráneo/Hispano, piel 8, negro, corto
+- [ ] [Heriberto Morales](https://www.google.com/search?tbm=isch&q=Heriberto+Morales+Monarcas+Morelia+futbolista+1995) · Monarcas Morelia 1995-2004 · Mediterráneo/Hispano, piel 8, negro, corto
 - [ ] [Claudio da Silva 'Claudinho'](https://www.google.com/search?tbm=isch&q=Claudio+da+Silva+%27Claudinho%27+Monarcas+Morelia+futbolista+1997) · Monarcas Morelia 1997-2000 · Mestizo (blanco/negro), piel 13, negro, corto
 - [ ] [Hernán Cristante](https://www.google.com/search?tbm=isch&q=Hern%C3%A1n+Cristante+Toluca+futbolista+1997) · Toluca 1997-2010 · Mediterráneo/Hispano, piel 4, castaño oscuro, corto
+- [ ] [Hugo Norberto Castillo](https://www.google.com/search?tbm=isch&q=Hugo+Norberto+Castillo+Atlas+futbolista+1998) · Atlas 1998-2001 · Mediterráneo/Hispano, piel 6, castaño oscuro, corto
 - [ ] [Darío Franco](https://www.google.com/search?tbm=isch&q=Dar%C3%ADo+Franco+Monarcas+Morelia+futbolista+1999) · Monarcas Morelia 1999-2003 · Mediterráneo/Hispano, piel 5, castaño oscuro, corto
 - [ ] [Alex Fernandes](https://www.google.com/search?tbm=isch&q=Alex+Fernandes+Monarcas+Morelia+futbolista+1999) · Monarcas Morelia 1999-2003 · Mestizo (blanco/negro), piel 12, negro, corto
 - [ ] [Omar Briceño](https://www.google.com/search?tbm=isch&q=Omar+Brice%C3%B1o+Atlas+futbolista+1999) · Atlas 1999-2004 · Mediterráneo/Hispano, piel 8, negro, corto
@@ -117,6 +122,7 @@ Tip: haz 10 por sesión. Marca la casilla al terminar cada uno.
 - [ ] [Jorge Almirón](https://www.google.com/search?tbm=isch&q=Jorge+Almir%C3%B3n+Monarcas+Morelia+futbolista+2000) · Monarcas Morelia 2000-2004 · Mediterráneo/Hispano, piel 4, castaño oscuro, medio
 - [ ] [Miguel Calero](https://www.google.com/search?tbm=isch&q=Miguel+Calero+Pachuca+futbolista+2000) · Pachuca 2000-2011 · Mestizo (blanco/negro), piel 14, negro, corto
 - [ ] [Antonio Naelson 'Sinha'](https://www.google.com/search?tbm=isch&q=Antonio+Naelson+%27Sinha%27+Toluca+futbolista+2000) · Toluca 2000-2012 · Mestizo (blanco/negro), piel 12, negro, corto
+- [ ] [Rodrigo 'Pony' Ruiz](https://www.google.com/search?tbm=isch&q=Rodrigo+%27Pony%27+Ruiz+Santos+Laguna+futbolista+2000) · Santos Laguna 2000-2006 · Mediterráneo/Hispano, piel 6, negro, medio
 - [ ] [Andrés Chitiva](https://www.google.com/search?tbm=isch&q=Andr%C3%A9s+Chitiva+Pachuca+futbolista+2001) · Pachuca 2001-2007 · Mediterráneo/Hispano, piel 7, negro, corto
 - [ ] [Guillermo Franco](https://www.google.com/search?tbm=isch&q=Guillermo+Franco+Monterrey+futbolista+2002) · Monterrey 2002-2006 · Mediterráneo/Hispano, piel 6, castaño oscuro, medio
 - [ ] [Walter Gaitán](https://www.google.com/search?tbm=isch&q=Walter+Gait%C3%A1n+Tigres+futbolista+2002) · Tigres 2002-2007 · Mediterráneo/Hispano, piel 5, castaño oscuro, medio

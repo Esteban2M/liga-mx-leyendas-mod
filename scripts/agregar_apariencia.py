@@ -243,6 +243,8 @@ Jared Borgetti|H|6|Ne|Co|
 Oribe Peralta|H|9|Ne|Co|
 Matías Vuoso|H|5|CO|Me|?
 Djaniny Tavares|A|17|Ne|Co|
+Pedro Muñoz|H|8|Ne|Co|?
+Rodrigo 'Pony' Ruiz|H|6|Ne|Me|?
 Miguel Calero|M|14|Ne|Co|?
 Óscar Ustari|H|4|CO|Co|
 Leobardo López|H|8|Ne|Co|
@@ -320,6 +322,8 @@ Daniel Osorno|H|7|Ne|Me|
 Julián Quiñones|A|17|Ne|Co|
 Andrés Guardado|H|6|CO|Co|
 Julio Furch|H|5|CO|Co|
+Edwin Cubero|H|8|Ne|Co|?
+Hugo Norberto Castillo|H|6|CO|Co|?
 Pablo Larios|H|7|Ne|Me|
 Jorge Villalpando|H|8|Ne|Co|
 Arturo Álvarez|H|8|Ne|Me|?
@@ -359,6 +363,8 @@ Miguel Sabah|H|8|Ne|Co|
 Luis Gabriel Rey|H|7|Ne|Co|
 Rafael Márquez Lugo|H|7|Ne|Co|
 Raúl Ruidíaz|H|9|Ne|Co|
+Heriberto Morales|H|8|Ne|Co|?
+Mario 'Mudo' Juárez|H|8|Ne|Co|?
 Carlos Briones|H|8|Ne|Co|?
 Alan Cruz|H|8|Ne|Co|?
 Marcelo Gonçalves|H|7|Ne|Co|?
@@ -416,6 +422,7 @@ Danilinho|M|13|Ne|Co|
 Emanuel Villa|H|5|CO|Co|
 Camilo Sanvezzo|H|6|Ne|Co|
 Mauro Gerk|H|4|CO|Co|?
+Ángel Sepúlveda|H|9|Ne|Co|
 """
 
 COLUMNAS = ["etnia", "tono_piel", "color_pelo", "largo_pelo", "confianza_apariencia"]
