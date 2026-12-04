@@ -249,7 +249,7 @@ Ficha: `docs/fichas/19 - Arbitros.md`. La fecha de nacimiento está ajustada par
 
 ## Fase 7. Escudos y uniformes
 
-Esta fase tiene su propia guía, con la hoja de colores y patrones de los 18 clubes, la lista de escudos por conseguir y un script que arma el `config.xml`: **[Uniformes y escudos](Uniformes%20y%20escudos.md)** (en el PR #8; si el enlace no abre, es que aún no se fusiona).
+Esta fase tiene su propia guía, con la hoja de colores y patrones de los 18 clubes, la lista de escudos por conseguir y un script que arma el `config.xml`: **[Uniformes y escudos](Uniformes%20y%20escudos.md)**.
 
 Lo que necesitas saber antes de empezar:
 
