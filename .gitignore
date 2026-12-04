@@ -23,3 +23,6 @@ desktop.ini
 # Archivos generados por FM (se regeneran desde data/)
 *.fmf.bak
 output/
+
+# Escudos reales: marca registrada, se quedan fuera del repo (ver docs/Uniformes y escudos.md)
+graphics/logos/*.png
