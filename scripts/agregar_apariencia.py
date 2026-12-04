@@ -1,5 +1,5 @@
 """
-Agrega la apariencia física de las 347 leyendas a la plantilla.
+Agrega la apariencia física de las leyendas a la plantilla.
 
 Lee y reescribe:
     data/Liga MX Leyendas - Plantillas.csv
@@ -282,7 +282,6 @@ Félix Fernández|H|5|CO|Me|?
 Federico Vilar|H|4|CO|Co|
 Miguel 'Piojo' Herrera|H|6|Ne|Me|
 Raúl 'Potro' Gutiérrez|H|6|Ne|Me|
-Daniel Arreola|H|8|Ne|Co|
 Javier Muñoz Mustafá|H|5|CO|Co|
 José Guadalupe Cruz|H|8|Ne|Co|?
 Wilson Graniolatti|H|4|CO|Me|?
@@ -310,6 +309,7 @@ Jesús Angulo|H|8|Ne|Co|
 Omar Briceño|H|8|Ne|Co|?
 Aldo Rocha|H|8|Ne|Co|
 Jeremy Márquez|H|6|CO|Co|
+Diego Barbosa|H|8|Ne|Co|
 Miguel Zepeda|H|7|Ne|Co|
 Juan Carlos Medina|H|7|Ne|Co|
 Daniel Osorno|H|7|Ne|Me|
@@ -371,7 +371,7 @@ Eustacio Rizo|H|8|Ne|Co|?
 Osmar Donizete|M|14|Ne|Co|?
 Edson Zwaricz|H|4|CO|Co|?
 Claudio Morena|H|5|CO|Me|?
-Hugo Enrique Kiesse|H|7|Ne|Me|?
+Hugo Enrique Kiese|H|7|Ne|Me|?
 Miguel Ángel Gamboa|H|7|Ne|Me|?
 Sebastián Abreu|H|6|Ne|Me|
 Reinaldo Navia|H|7|Ne|Co|
@@ -400,7 +400,6 @@ José Guadalupe Martínez|H|8|Ne|Co|?
 Antonio Valencia|A|17|Ne|Co|
 Jaime Gómez Valencia|H|8|Ne|Co|
 Miguel Ángel Martínez|H|8|Ne|Co|
-Miguel Samudio|H|8|Ne|Co|
 Jonathan Bornstein|H|4|CO|Co|
 William da Silva|M|13|Ne|Co|?
 Rubén Omar Romano|H|5|CO|Me|

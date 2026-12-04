@@ -23,10 +23,10 @@ Son 2 minutos. Con esa respuesta se cierra la Fase 0 y se decide qué versión c
 
 - [x] Plan v1 escrito ([docs/Plan v1](docs/Plan%20v1%20-%20Mod%20Liga%20MX%20de%20Leyendas.md))
 - [x] 18 clubes elegidos (incluye históricos: Atlante, Tecos, Tiburones Rojos, Monarcas)
-- [x] Plantillas: 347 leyendas con posición, época, nacionalidad y nivel 12–20 (327 confianza alta, 20 media)
+- [x] Plantillas: 346 leyendas (v5) con posición, época, nacionalidad y nivel 12–20
 - [x] 27 árbitros con CA/PA y atributos (los atributos son estimados)
-- [x] Roles y rasgos de FM para las 347 leyendas (PR #1)
-- [x] Apariencia física de las 347 leyendas: etnia, tono de piel, color y largo de pelo ([scripts/agregar_apariencia.py](scripts/agregar_apariencia.py))
+- [x] Roles y rasgos de FM para las 346 leyendas (PR #1)
+- [x] Apariencia física de las 346 leyendas: etnia, tono de piel, color y largo de pelo ([scripts/agregar_apariencia.py](scripts/agregar_apariencia.py))
 - [x] Repositorio en GitHub con datos, plan y carpetas para gráficos
 
 ## Decisiones abiertas 🤔
@@ -38,7 +38,7 @@ Son 2 minutos. Con esa respuesta se cierra la Fase 0 y se decide qué versión c
 ## Pendientes de datos (se pueden hacer sin el juego)
 
 - [ ] Revisar los 4 jugadores "por confirmar"
-- [ ] Revisar los 20 jugadores de confianza media
+- [x] Revisar los 20 jugadores de confianza media
 - [ ] Ajustar los 117 roles de confianza baja (son roles genéricos por posición)
 - [ ] Revisar con foto la apariencia de los 126 jugadores en amarillo (confianza Baja), sobre todo los de antes de 1980
 - [ ] Caras reales (facepack en graphics/caras), para después
@@ -57,7 +57,7 @@ Marca una fase solo cuando su prueba pase.
 - [ ] **Fase 1.** Prueba mínima: 1 club con 5 leyendas
   - Prueba: el club aparece en una partida nueva. Decidir clubes históricos y probar si el juego genera atributos solo con CA/PA.
 - [ ] **Fase 2.** Cerrar pendientes de la hoja y correr el script de Python
-  - Prueba: el script produce un CSV con CA, PA, fecha de nacimiento y posición para los 347.
+  - Prueba: el script produce un CSV con CA, PA, fecha de nacimiento y posición para los 346.
 - [ ] **Fase 3.** Capturar las 18 plantillas en el editor (un club por sesión)
   - Prueba: 18 clubes con 17 a 22 jugadores y al menos 2 porteros cada uno.
   - Clubes capturados: 0 de 18
@@ -84,4 +84,4 @@ Una línea por sesión de trabajo. Sirve para ver que sí avanzas.
 | --- | --- |
 | 2 dic 2026 | Plan v1, repo en GitHub, roles y rasgos de FM para las 347 leyendas, este archivo de progreso |
 | 2 dic 2026 | Script de atributos: CA/PA, fecha de nacimiento y 47 atributos para las 347 leyendas |
-| 3 dic 2026 | Apariencia física (etnia, piel, pelo) para las 347 leyendas |
+| 3 dic 2026 | Plantilla v5 (346 leyendas, revisados los 20 de confianza media) y apariencia física (etnia, piel, pelo) |
