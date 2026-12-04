@@ -23,3 +23,6 @@ desktop.ini
 # Archivos generados por FM (se regeneran desde data/)
 *.fmf.bak
 output/
+
+# Gráficos con derechos de terceros (el repo es público)
+graphics/caras/*.png

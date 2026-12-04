@@ -8,6 +8,8 @@
 
 Guarda un archivo .fmf vacío y comprueba que el juego lo carga. Con eso se cierra la Fase 0.
 
+Cómo hacerlo, clic por clic: [Guía completa, Fase 0](docs/Guia%20completa.md#fase-0-instalar-el-editor-y-guardar-un-archivo-vacío).
+
 ---
 
 ## Resumen rápido
@@ -28,6 +30,7 @@ Guarda un archivo .fmf vacío y comprueba que el juego lo carga. Con eso se cier
 - [x] Roles y rasgos de FM para las 353 leyendas (PR #1)
 - [x] Apariencia física de las 353 leyendas: etnia, tono de piel, color y largo de pelo ([scripts/agregar_apariencia.py](scripts/agregar_apariencia.py))
 - [x] Repositorio en GitHub con datos, plan y carpetas para gráficos
+- [x] [Guía completa](docs/Guia%20completa.md) de todas las fases y fichas de captura por club en `docs/fichas/` ([scripts/generar_fichas.py](scripts/generar_fichas.py))
 
 ## Decisiones abiertas 🤔
 
@@ -90,3 +93,4 @@ Una línea por sesión de trabajo. Sirve para ver que sí avanzas.
 | 3 dic 2026 | Roles y rasgos de 49 leyendas que tenían rol genérico; atributos recalculados |
 | 4 dic 2026 | Apariencia: corregidos 9 jugadores dudosos y lista de 120 con enlaces a fotos |
 | 4 dic 2026 | Decidido FM27. Plantilla v6: 7 leyendas nuevas para Santos, Atlas, Morelia y Querétaro (353 en total), con roles, apariencia y atributos |
+| 4 dic 2026 | Guía completa paso a paso y fichas de captura (una por club + árbitros) |
