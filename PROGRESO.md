@@ -47,6 +47,8 @@ Cómo hacerlo, clic por clic: [Guía completa, Fase 0](docs/Guia%20completa.md#f
 - [x] Primera pasada de apariencia dudosa: 6 confirmados y 3 ajustados (Antônio Carlos Santos, Juninho, Paulinho, Donizete, Valenciano…)
 - [ ] Revisar con foto los 126 que quedan en amarillo, con la lista de enlaces: [docs/Revision apariencia con foto.md](docs/Revision%20apariencia%20con%20foto.md) (49 son de antes de 1980; 10 por sesión)
 - [ ] Caras reales (facepack en graphics/caras), para después
+- [ ] Juntar los 18 escudos en PNG (Paso 2 de [la guía](docs/Uniformes%20y%20escudos.md)); se puede hacer sin el juego
+- [ ] Revisar con foto los colores de confianza Baja (Morelia, Tecos visita)
 - [x] Atlas, Santos, Monarcas y Querétaro tenían 17 jugadores: se sumaron 7 leyendas y ahora todos tienen 18 o más
 - [x] Script de Python: nivel → CA/PA, fecha de nacimiento (24–31 años) y atributos 1–20 ([scripts/calcular_atributos.py](scripts/calcular_atributos.py), PR #3)
 - [ ] Revisar la muestra del América y ajustar el script si algo no te cuadra
@@ -75,6 +77,8 @@ Marca una fase solo cuando su prueba pase.
 
 - [ ] **Fase 6.** Un DT por club con formación y estilo
 - [ ] **Fase 7.** Escudos y uniformes clásicos (2D + colores 3D)
+  - Preparado sin el juego: colores de los 18 clubes, 54 kits 2D y script de config.xml. Guía en 5 pasos: [docs/Uniformes y escudos.md](docs/Uniformes%20y%20escudos.md)
+  - Escudos conseguidos: 0 de 18 · IDs anotados: 0 de 18
 - [ ] **Fase 8.** Interfaz mexicana y marcador (si no sale, pasa a v1.1 sin culpa)
 
 **Bloque C: entrega**
@@ -93,4 +97,5 @@ Una línea por sesión de trabajo. Sirve para ver que sí avanzas.
 | 3 dic 2026 | Roles y rasgos de 49 leyendas que tenían rol genérico; atributos recalculados |
 | 4 dic 2026 | Apariencia: corregidos 9 jugadores dudosos y lista de 120 con enlaces a fotos |
 | 4 dic 2026 | Decidido FM27. Plantilla v6: 7 leyendas nuevas para Santos, Atlas, Morelia y Querétaro (353 en total), con roles, apariencia y atributos |
+| 4 dic 2026 | Uniformes y escudos: hoja de colores de los 18 clubes, kits 2D, lista de escudos y script de config.xml |
 | 4 dic 2026 | Guía completa paso a paso y fichas de captura (una por club + árbitros) |
